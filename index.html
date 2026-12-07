@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epazote de perro</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf5e9;
+            color: #29432d;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #276749;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #b7cbb5;
+        }
+
+        h2 {
+            color: #276749;
+            border-bottom: 2px solid #9ac69b;
+            padding-bottom: 8px;
+        }
+
+        .foto {
+            text-align: center;
+        }
+
+        .foto img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 12px;
+        }
+
+        .comentario {
+            background-color: #e5f3e3;
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+
+        input, textarea {
+            width: 95%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #9bb89a;
+            border-radius: 7px;
+            font-family: Arial;
+        }
+
+        button {
+            background-color: #276749;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1c4532;
+        }
+
+        footer {
+            background-color: #276749;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 Epazote de perro 🌿</h1>
+    <p>Conociendo una planta medicinal de México</p>
+</header>
+
+<div class="contenedor">
+
+    <section>
+        <h2>¿Qué es el epazote de perro?</h2>
+        <p>
+            El epazote de perro es una planta herbácea originaria
+            de México. Es conocida por su olor característico y
+            por sus usos tradicionales dentro de la medicina popular.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nombre científico</h2>
+        <p><b>Nombre común:</b> Epazote de perro.</p>
+        <p><b>Nombre científico:</b> Chenopodium graveolens.</p>
+        <p><b>Familia:</b> Amaranthaceae.</p>
+        <p><b>Origen:</b> México.</p>
+    </section>
+
+    <section class="foto">
+        <h2>Fotografía de la planta</h2>
+        <img
+        src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+        alt="Planta de epazote de perro">
+        <p>Ejemplar de Chenopodium graveolens.</p>
+    </section>
+
+    <section>
+        <h2>Características</h2>
+        <ul>
+            <li>Es una planta herbácea.</li>
+            <li>Puede alcanzar aproximadamente un metro de altura.</li>
+            <li>Su tallo es liso y puede ser ramificado.</li>
+            <li>Sus hojas son alargadas y puntiagudas.</li>
+            <li>Sus flores son pequeñas y de color verde.</li>
+            <li>Tiene un olor fuerte y característico.</li>
+            <li>Produce numerosas semillas pequeñas.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Usos tradicionales</h2>
+        <p>
+            En distintas comunidades de México se ha utilizado
+            tradicionalmente para molestias estomacales, cólicos
+            e inflamación del vientre. También se registra su uso
+            tradicional en infusiones para problemas respiratorios.
+        </p>
+        <p>
+            <b>Importante:</b> Estos son usos de la medicina
+            tradicional y no sustituyen la atención médica.
+            No debe consumirse sin orientación de un profesional
+            de la salud.
+        </p>
+    </section>
+
+    <section>
+        <h2>Comentarios sobre la planta</h2>
+
+        <div class="comentario">
+            <b>Comentario 1:</b>
+            Es una planta interesante por su olor y sus
+            características naturales.
+        </div>
+
+        <div class="comentario">
+            <b>Comentario 2:</b>
+            Es importante conocer las plantas que forman
+            parte de las tradiciones de México.
+        </div>
+
+        <div class="comentario">
+            <b>Comentario 3:</b>
+            El epazote de perro representa parte del
+            conocimiento tradicional sobre las plantas.
+        </div>
+    </section>
+
+    <section>
+        <h2>Comparte tu experiencia</h2>
+        <p>
+            ¿Conoces esta planta? ¿La has visto en tu comunidad?
+            Escribe tu experiencia:
+        </p>
+
+        <form id="formulario">
+            <input type="text" id="nombre"
+            placeholder="Escribe tu nombre" required>
+
+            <textarea id="experiencia"
+            placeholder="Comparte tu experiencia con la planta..."
+            rows="4" required></textarea>
+
+            <button type="submit">Enviar comentario</button>
+        </form>
+
+        <div id="nuevosComentarios"></div>
+    </section>
+
+    <section>
+        <h2>Conclusión</h2>
+        <p>
+            El epazote de perro es una planta originaria de México
+            que posee características particulares y forma parte
+            de los conocimientos tradicionales de diferentes
+            comunidades. Conocerla nos ayuda a valorar la
+            biodiversidad y la importancia de las plantas.
+        </p>
+    </section>
+
+    <section>
+        <h2>Fuentes de información</h2>
+        <p>
+            Instituto Nacional de los Pueblos Indígenas:
+            <a href="https://www.gob.mx/inpi" target="_blank">
+                Consultar información
+            </a>
+        </p>
+        <p>
+            Enciclovida CONABIO:
+            <a href="https://enciclovida.mx/" target="_blank">
+                Consultar especies
+            </a>
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>🌱 Proyecto escolar: Epazote de perro 🌱</p>
+    <p>Conociendo y valorando las plantas de México</p>
+</footer>
+
+<script>
+    const formulario = document.getElementById("formulario");
+
+    formulario.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const nombre = document.getElementById("nombre").value;
+        const experiencia = document.getElementById("experiencia").value;
+
+        const comentario = document.createElement("div");
+        comentario.className = "comentario";
+
+        const titulo = document.createElement("b");
+        titulo.textContent = nombre + " comentó:";
+
+        const texto = document.createElement("p");
+        texto.textContent = experiencia;
+
+        comentario.appendChild(titulo);
+        comentario.appendChild(texto);
+
+        document.getElementById("nuevosComentarios")
+            .appendChild(comentario);
+
+        formulario.reset();
+    });
+</script>
+
+</body>
+</html>
